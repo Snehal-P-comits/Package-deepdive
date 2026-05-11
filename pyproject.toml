@@ -1,0 +1,48 @@
+[project]
+name = "package-deepdive"
+version = "0.1.0"
+description = "Exploring Python package internals, specifically focusing on the requests library and its dependency management"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Your Name", email = "your.email@example.com" }
+]
+keywords = ["python", "packages", "requests", "dependency-management"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=22.0",
+    "ruff>=0.1.0",
+]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311', 'py312', 'py313', 'py314']
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"
+select = ["E", "F", "W"]
+ignore = ["E501"]  # Line too long - handled by black
+
+[project.urls]
+Repository = "https://github.com/yourusername/package-deepdive"
+Issues = "https://github.com/yourusername/package-deepdive/issues"
