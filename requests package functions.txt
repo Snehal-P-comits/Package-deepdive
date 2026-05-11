@@ -1,0 +1,5 @@
+requests\__init__.py
+
+#this is a bit hacky, but it allows us to check for compatibility of dependencies 
+before we import the rest of the library, which may rely on those dependencies.
+def check_compatibility(urllib3_version, chardet_version, charset_normalizer_version):
